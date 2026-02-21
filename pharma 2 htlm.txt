@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Fitoterapia Assistant | IA para Farmacias</title>
+
+<!-- TailwindCSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Inter', sans-serif;
+}
+</style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-blue-600">AI Fitoterapia Assistant</h1>
+    <a href="#contacto" class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">
+      Solicitar demo
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-600 to-indigo-700 text-white pt-24">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- Texto -->
+    <div>
+      <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+        IA clínica para mejorar el consejo farmacéutico en fitoterapia
+      </h2>
+
+      <p class="text-lg opacity-90 mb-8">
+        Sistema inteligente que integra evidencia científica actualizada y detecta
+        interacciones suplemento–medicamento en tiempo real, ayudando al farmacéutico
+        a ofrecer recomendaciones seguras, personalizadas y profesionales.
+      </p>
+
+      <div class="flex gap-4">
+        <a href="#contacto" class="bg-white text-blue-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+          Solicitar acceso anticipado
+        </a>
+
+        <a href="#beneficios" class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-blue-700 transition">
+          Ver beneficios
+        </a>
+      </div>
+    </div>
+
+    <!-- Imagen decorativa -->
+    <div class="hidden md:block">
+      <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?q=80&w=1200&auto=format&fit=crop"
+      class="rounded-2xl shadow-2xl" alt="Farmacia digital">
+    </div>
+
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6 text-center">
+
+<h3 class="text-3xl font-bold mb-6">El desafío actual en la farmacia comunitaria</h3>
+
+<p class="max-w-3xl mx-auto text-lg text-gray-600">
+Los farmacéuticos necesitan ofrecer recomendaciones seguras sobre suplementos y plantas medicinales,
+pero la información científica cambia constantemente y el riesgo de interacciones medicamento–suplemento
+aumenta. Esto genera incertidumbre, mayor carga asistencial y riesgo clínico.
+</p>
+
+</div>
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+
+<h3 class="text-3xl font-bold text-center mb-16">Cómo ayuda nuestra solución</h3>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+<h4 class="text-xl font-semibold mb-4">Evidencia científica actualizada</h4>
+<p class="text-gray-600">
+Acceso inmediato a información validada sobre fitoterapia y suplementos alimenticios basada en literatura científica.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+<h4 class="text-xl font-semibold mb-4">Detección de interacciones</h4>
+<p class="text-gray-600">
+Identificación automática de interacciones entre suplementos y medicamentos para recomendaciones más seguras.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+<h4 class="text-xl font-semibold mb-4">Recomendaciones personalizadas</h4>
+<p class="text-gray-600">
+Apoyo al criterio profesional con sugerencias adaptadas al perfil del paciente en tiempo real.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+<h4 class="text-xl font-semibold mb-4">Mayor confianza del cliente</h4>
+<p class="text-gray-600">
+Mejora la experiencia del paciente con recomendaciones coherentes y basadas en evidencia.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+<h4 class="text-xl font-semibold mb-4">Reduce carga asistencial</h4>
+<p class="text-gray-600">
+Optimiza el tiempo del farmacéutico automatizando la búsqueda de información.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+<h4 class="text-xl font-semibold mb-4">Integración en farmacia</h4>
+<p class="text-gray-600">
+Diseñado específicamente para el flujo de trabajo de la farmacia comunitaria.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6 text-center">
+
+<h3 class="text-3xl font-bold mb-16">Cómo funciona</h3>
+
+<div class="grid md:grid-cols-3 gap-12">
+
+<div>
+<div class="text-4xl font-bold text-blue-600 mb-4">1</div>
+<p class="text-gray-600">Introduce el perfil del paciente o consulta clínica.</p>
+</div>
+
+<div>
+<div class="text-4xl font-bold text-blue-600 mb-4">2</div>
+<p class="text-gray-600">La IA analiza evidencia e interacciones en segundos.</p>
+</div>
+
+<div>
+<div class="text-4xl font-bold text-blue-600 mb-4">3</div>
+<p class="text-gray-600">Obtén recomendaciones claras y seguras para el consejo farmacéutico.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 bg-blue-600 text-white text-center">
+<div class="max-w-3xl mx-auto px-6">
+
+<h3 class="text-3xl font-bold mb-6">
+Transforma el consejo farmacéutico con inteligencia artificial
+</h3>
+
+<p class="mb-8 opacity-90">
+Solicita acceso anticipado y descubre cómo mejorar la seguridad y calidad del servicio en tu farmacia.
+</p>
+
+<a href="#contacto" class="bg-white text-blue-700 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition">
+Solicitar demo gratuita
+</a>
+
+</div>
+</section>
+
+<!-- FORMULARIO CONTACTO -->
+<section id="contacto" class="py-20 bg-gray-50">
+<div class="max-w-3xl mx-auto px-6">
+
+<h3 class="text-3xl font-bold text-center mb-10">Solicitar información</h3>
+
+<form action="mailto:mabecerra225@gmail.com" method="POST" enctype="text/plain"
+class="bg-white p-10 rounded-2xl shadow-md space-y-6">
+
+<div>
+<label class="block mb-2 font-medium">Nombre completo</label>
+<input type="text" name="nombre" required class="w-full border rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500">
+</div>
+
+<div>
+<label class="block mb-2 font-medium">Email profesional</label>
+<input type="email" name="email" required class="w-full border rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500">
+</div>
+
+<div>
+<label class="block mb-2 font-medium">Farmacia / Organización</label>
+<input type="text" name="empresa" class="w-full border rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500">
+</div>
+
+<div>
+<label class="block mb-2 font-medium">Mensaje</label>
+<textarea name="mensaje" rows="4" class="w-full border rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500"></textarea>
+</div>
+
+<button class="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold hover:bg-blue-700 transition">
+Enviar solicitud
+</button>
+
+</form>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white py-12 text-center">
+<p class="opacity-80">
+© 2026 AI Fitoterapia Assistant — Innovación en farmacia comunitaria
+</p>
+</footer>
+
+</body>
+</html>
